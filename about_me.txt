@@ -1,1 +1,3 @@
 "My name is Fakhar Humayun. I am learning Git and GitHub." 
+"I enjoy learning new technologies and working on projects." 
+"I enjoy learning new technologies and working on projects." 
